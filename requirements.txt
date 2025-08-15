@@ -1,0 +1,15 @@
+numpy==1.26.4
+pandas==2.3.1
+scikit-learn==1.7.1
+matplotlib==3.10.5
+seaborn==0.13.2
+jupyter==1.1.1
+scikit-image==0.25.2
+plotly==6.3.0
+scipy==1.15.3
+pillow==11.3.0
+networkx==3.4.2
+imageio==2.37.0
+tifffile==2025.5.10
+# TensorFlow installation failed due to disk space
+# tensorflow==2.15.0 
