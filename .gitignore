@@ -84,4 +84,13 @@ logs/
 *.tmp
 *.temp
 temp/
-tmp/ 
+tmp/ *.pyc
+.ipynb_checkpoints/
+data/*.npy
+data/images/*
+data/*.joblib
+data/*.pkl
+checkpoints/
+runs/
+models/*.h5
+models/*.ckpt

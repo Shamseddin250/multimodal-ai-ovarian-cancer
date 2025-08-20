@@ -11,5 +11,5 @@ pillow==11.3.0
 networkx==3.4.2
 imageio==2.37.0
 tifffile==2025.5.10
-# TensorFlow installation failed due to disk space
+
 # tensorflow==2.15.0 

@@ -1,0 +1,4 @@
+model,accuracy,roc_auc
+tab_only,0.8,0.8657407407407408
+img_only,1.0,1.0
+fused,1.0,1.0
