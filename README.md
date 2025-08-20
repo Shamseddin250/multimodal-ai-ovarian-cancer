@@ -1,5 +1,14 @@
 # Multimodal AI Project
 
+
+## 📎 Submission Links (Google Drive)
+- **Main Drive Folder:(https://drive.google.com/drive/folders/1Nwe0Fz-nehVQHVyswZWCI9w0NlThhKRS?usp=sharing)
+
+
+
+
+
+
 This project is set up for multimodal AI research and development, including data analysis, machine learning, and visualization.
 
 ## Project Structure
