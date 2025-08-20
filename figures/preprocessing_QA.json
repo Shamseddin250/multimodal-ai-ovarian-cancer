@@ -1,0 +1,62 @@
+{
+  "paths": {
+    "root": "C:\\Users\\acer\\Desktop\\multimodal-ai",
+    "data": "C:\\Users\\acer\\Desktop\\multimodal-ai\\data"
+  },
+  "tabular": {
+    "train_means_cols0_1": [
+      6.51925802230835e-09,
+      -8.692343733684993e-09
+    ],
+    "train_stds_cols0_1": [
+      1.0,
+      0.9999999403953552
+    ],
+    "brca_uniques_train": [
+      0.0,
+      1.0
+    ],
+    "train_shape": [
+      96,
+      3
+    ],
+    "test_shape": [
+      30,
+      3
+    ]
+  },
+  "images": {
+    "train": {
+      "min": 0.0,
+      "max": 1.0,
+      "dtype": "float32",
+      "shape": [
+        96,
+        64,
+        64,
+        1
+      ]
+    },
+    "test": {
+      "min": 0.0,
+      "max": 1.0,
+      "dtype": "float32",
+      "shape": [
+        30,
+        64,
+        64,
+        1
+      ]
+    }
+  },
+  "split": {
+    "n_train": 96,
+    "n_test": 30,
+    "train_ratio": 0.7619047619047619,
+    "class_ratio_train": 0.3958333333333333,
+    "class_ratio_test": 0.4,
+    "class_ratio_diff": 0.004166666666666707,
+    "aligned_train": true,
+    "aligned_test": true
+  }
+}

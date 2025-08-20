@@ -1,96 +1,45 @@
-# Virtual Environment
+# --- Project-specific ignores ---
+
+# Python virtual envs (very large)
 .venv/
 venv/
 env/
 ENV/
 
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
+# Jupyter checkpoints
+.ipynb_checkpoints/
 
-# Jupyter Notebook
-.ipynb_checkpoints
-
-# IPython
-profile_default/
-ipython_config.py
-
-# Environment variables
-.env
-.venv
-env/
-venv/
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-# OS
+# OS cruft
 .DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
 Thumbs.db
 
-# Data files (uncomment if you want to exclude data)
-# data/
-# *.csv
-# *.xlsx
-# *.json
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
 
-# Figures (uncomment if you want to exclude generated figures)
-# figures/
-# *.png
-# *.jpg
-# *.pdf
+# Build artifacts
+*.egg-info/
+dist/
+build/
+*.egg
+*.whl
 
-# Logs
-*.log
-logs/
-
-# Model files
-*.pkl
-*.joblib
-*.h5
-*.hdf5
-*.pb
-*.onnx
-
-# Temporary files
-*.tmp
-*.temp
-temp/
-tmp/ *.pyc
-.ipynb_checkpoints/
-data/*.npy
-data/images/*
-data/*.joblib
-data/*.pkl
-checkpoints/
+# Model artifacts and run logs (keep only in Google Drive)
+models/
 runs/
-models/*.h5
-models/*.ckpt
+checkpoints/
+*.keras
+*.h5
+*.ckpt
+*.pt
+
+# Data generated images (too many PNGs); keep arrays in Drive if very large
+data/images/
+
+# Large NumPy arrays (OPTIONAL: if yours are big; commit only tiny demos)
+# data/X_*.npy
+
+# Notebook autosaves
+*.ipynb_checkpoints

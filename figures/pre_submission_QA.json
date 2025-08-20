@@ -1,0 +1,16 @@
+{
+  "paths": {
+    "root": "C:\\Users\\acer\\Desktop\\multimodal-ai",
+    "data": "C:\\Users\\acer\\Desktop\\multimodal-ai\\data",
+    "figs": "C:\\Users\\acer\\Desktop\\multimodal-ai\\figures"
+  },
+  "metrics": {
+    "acc": 1.0,
+    "auc": 1.0,
+    "source": "C:\\Users\\acer\\Desktop\\multimodal-ai\\figures\\test_metrics.csv"
+  },
+  "artifacts": {
+    "report_pdf": true,
+    "architecture_png": true
+  }
+}
